@@ -76,7 +76,7 @@ Include color images, normal maps, and any opacity, metallic, roughness, or emis
 6. In the FBX options:
    - Enable **Smoothing Groups**.
    - Disable **Animation**.
-   - Disable **Embed Media**; you copied the images separately.
+   - Enable **Embed Media**.
    - Keep **Units > Automatic** enabled and **Up Axis > Y**.
 7. Click **Export Selection**.
 
